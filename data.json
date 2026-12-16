@@ -4,7 +4,7 @@
   "url": "https://maplestory-classic.com/market.json",
   "updatedAt": "2026-12-15T18:00:52+00:00"
  },
- "generatedAt": "2026-12-16T14:25:40+00:00",
+ "generatedAt": "2026-12-16T22:15:27+00:00",
  "base": {
   "start": "2026-10-21",
   "end": "2026-10-27",
@@ -7645,7 +7645,7 @@
    "ok": false,
    "items": 0,
    "asked": 79,
-   "errors": 1
+   "errors": 0
   },
   "kerning": {
    "ok": false,
